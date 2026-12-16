@@ -45,3 +45,6 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Page structure
+- Keep route files focused on route metadata and compose page content from `src/components/marketing`; this keeps presentation separate from routing.
