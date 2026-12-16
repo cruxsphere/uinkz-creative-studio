@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./landing-page.css";
 import {
   Activity,
   ArrowDown,
